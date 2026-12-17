@@ -1,0 +1,15 @@
+{
+  "name": "shopify-bulk-content-updater",
+  "version": "1.0.0",
+  "description": "Safe bulk find & replace in Shopify product descriptions, in every language (default + translations), with dry run, backups and restore.",
+  "type": "module",
+  "bin": { "shopify-bulk": "src/cli.js" },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "export": "node src/cli.js export",
+    "replace": "node src/cli.js replace"
+  },
+  "engines": { "node": ">=22" },
+  "keywords": ["shopify", "graphql", "translations", "bulk-edit", "arabic"],
+  "license": "MIT"
+}
